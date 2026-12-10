@@ -1,0 +1,67 @@
+{"timestamp":"2026-12-09T15:39:20.373345500Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Call internal build started callbacks\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:20.374911000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Call internal build started callbacks\",\"depth\":1,\"durationTicks\":17668}"}
+{"timestamp":"2026-12-09T15:39:20.397653900Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Preprocess Player\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:20.525375400Z","thread_id":"46952","log_level":"Info","message":"1 URP assets included in build\r\n- PC_RPAsset - Assets/Settings/PC_RPAsset.asset\r\n\t - PC_Renderer - Assets/Settings/PC_Renderer.asset - UnityEngine.Rendering.Universal.UniversalRendererData\r\n"}
+{"timestamp":"2026-12-09T15:39:20.623398100Z","thread_id":"46952","log_level":"Info","message":"[TestRunBuilder] Creating new file 'Assets/Resources/PerformanceTestRunInfo.json' (3127 bytes)"}
+{"timestamp":"2026-12-09T15:39:20.624679700Z","thread_id":"46952","log_level":"Info","message":"[TestRunBuilder] Creating new file 'Assets/Resources/PerformanceTestRunSettings.json' (23 bytes)"}
+{"timestamp":"2026-12-09T15:39:20.687408700Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Preprocess Player\",\"depth\":1,\"durationTicks\":2897961}"}
+{"timestamp":"2026-12-09T15:39:20.687422300Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Save scenes before build\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:20.694161200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Save scenes before build\",\"depth\":1,\"durationTicks\":67202}"}
+{"timestamp":"2026-12-09T15:39:20.816439500Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare For Build\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:20.852187300Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare For Build\",\"depth\":1,\"durationTicks\":357602}"}
+{"timestamp":"2026-12-09T15:39:20.852446600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"ProducePlayerScriptAssemblies\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:23.301454600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prebuild Cleanup and Recompile\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:23.414443000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Compile scripts\",\"depth\":3}"}
+{"timestamp":"2026-12-09T15:39:27.031397200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Compile scripts\",\"depth\":3,\"durationTicks\":36169541}"}
+{"timestamp":"2026-12-09T15:39:27.031410200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Generate and validate platform script types\",\"depth\":3}"}
+{"timestamp":"2026-12-09T15:39:27.085962200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Generate and validate platform script types\",\"depth\":3,\"durationTicks\":545168}"}
+{"timestamp":"2026-12-09T15:39:27.085968300Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prebuild Cleanup and Recompile\",\"depth\":2,\"durationTicks\":37845566}"}
+{"timestamp":"2026-12-09T15:39:27.088396100Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"ProducePlayerScriptAssemblies\",\"depth\":1,\"durationTicks\":62359310}"}
+{"timestamp":"2026-12-09T15:39:27.088664800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Verify Build setup\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:27.112517000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetUnityAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:27.162037400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetUnityAssemblies\",\"depth\":2,\"durationTicks\":495485}"}
+{"timestamp":"2026-12-09T15:39:27.162053100Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetPlayerAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:27.197002600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetPlayerAssemblies\",\"depth\":2,\"durationTicks\":349280}"}
+{"timestamp":"2026-12-09T15:39:27.197338600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Check old data build\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:27.252928000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Check old data build\",\"depth\":2,\"durationTicks\":555838}"}
+{"timestamp":"2026-12-09T15:39:27.253012200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Verify Build setup\",\"depth\":1,\"durationTicks\":1643794}"}
+{"timestamp":"2026-12-09T15:39:27.253405400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare assets for target platform\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:27.261490800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare assets for target platform\",\"depth\":1,\"durationTicks\":80666}"}
+{"timestamp":"2026-12-09T15:39:27.261508800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare splash screen\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:27.267167400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare splash screen\",\"depth\":1,\"durationTicks\":56263}"}
+{"timestamp":"2026-12-09T15:39:27.280756500Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Build scripts DLLs\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:27.283048800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetSystemAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:27.288862800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetSystemAssemblies\",\"depth\":2,\"durationTicks\":58191}"}
+{"timestamp":"2026-12-09T15:39:27.347726000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Build scripts DLLs\",\"depth\":1,\"durationTicks\":669742}"}
+{"timestamp":"2026-12-09T15:39:27.487215700Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Building scenes\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:27.487226000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Building scene Assets/Scenes/SampleScene.unity\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:27.643115200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Building scene Assets/Scenes/SampleScene.unity\",\"depth\":2,\"durationTicks\":1558716}"}
+{"timestamp":"2026-12-09T15:39:27.643119800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Building scenes\",\"depth\":1,\"durationTicks\":1559291}"}
+{"timestamp":"2026-12-09T15:39:27.794771600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Build GlobalGameManagers file\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:27.986699400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Build GlobalGameManagers file\",\"depth\":1,\"durationTicks\":1919450}"}
+{"timestamp":"2026-12-09T15:39:28.052391400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Writing asset files\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:28.052823600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Packaging assets - globalgamemanagers.assets\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:29.261187100Z","thread_id":"46952","log_level":"Warning","message":"Shader 'Hidden/Core/DebugOccluder': All SubShaders were stripped because their RenderPipeline tags do not match any active render pipeline asset configured for this build target. This shader will not render. Configure the matching RenderPipelineAsset in QualitySettings/GraphicsSettings, or remove this shader from the build."}
+{"timestamp":"2026-12-09T15:39:29.296005500Z","thread_id":"46952","log_level":"Warning","message":"Shader 'Hidden/Core/DebugOcclusionTest': All SubShaders were stripped because their RenderPipeline tags do not match any active render pipeline asset configured for this build target. This shader will not render. Configure the matching RenderPipelineAsset in QualitySettings/GraphicsSettings, or remove this shader from the build."}
+{"timestamp":"2026-12-09T15:39:29.457341700Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Packaging assets - globalgamemanagers.assets\",\"depth\":2,\"durationTicks\":14044921}"}
+{"timestamp":"2026-12-09T15:39:29.457361300Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Packaging assets - resources.assets\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:29.510101400Z","thread_id":"46952","log_level":"Warning","message":"Shader warning in 'TextMeshPro/Mobile/Distance Field': #pragma enable_d3d11_debug_symbols has been deprecated, instead please use #pragma enable_debug_symbols at line 84"}
+{"timestamp":"2026-12-09T15:39:29.542343700Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Packaging assets - resources.assets\",\"depth\":2,\"durationTicks\":849677}"}
+{"timestamp":"2026-12-09T15:39:29.542363800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Packaging assets - sharedassets0.assets\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:29.674696500Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Packaging assets - sharedassets0.assets = additional assets for scene 0: Assets/Scenes/SampleScene.unity\",\"depth\":2,\"durationTicks\":1322989}"}
+{"timestamp":"2026-12-09T15:39:29.691691200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Writing asset files\",\"depth\":1,\"durationTicks\":16393053}"}
+{"timestamp":"2026-12-09T15:39:29.691712700Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Building Resources/unity_builtin_extra\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:29.997585300Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Building Resources/unity_builtin_extra\",\"depth\":1,\"durationTicks\":3058580}"}
+{"timestamp":"2026-12-09T15:39:29.998333800Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Write data build dirty tracking information\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:30.302630700Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Write data build dirty tracking information\",\"depth\":1,\"durationTicks\":3042722}"}
+{"timestamp":"2026-12-09T15:39:30.310409900Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Postprocess built player\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:30.319721100Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Setup incremental player build\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:30.377732200Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Setup incremental player build\",\"depth\":2,\"durationTicks\":580203}"}
+{"timestamp":"2026-12-09T15:39:30.377744500Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Incremental player build\",\"depth\":2}"}
+{"timestamp":"2026-12-09T15:39:31.165297900Z","thread_id":"46952","log_level":"Error","message":"TaskCanceledException: A task was canceled."}
+{"timestamp":"2026-12-09T15:39:31.165754400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Incremental player build\",\"depth\":2,\"durationTicks\":7880024}"}
+{"timestamp":"2026-12-09T15:39:31.165795100Z","thread_id":"46952","log_level":"Error","message":"Error building Player: 2 errors"}
+{"timestamp":"2026-12-09T15:39:31.165965600Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Postprocess built player\",\"depth\":1,\"durationTicks\":8555839}"}
+{"timestamp":"2026-12-09T15:39:31.261666000Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Call Post-Process callbacks\",\"depth\":1}"}
+{"timestamp":"2026-12-09T15:39:31.262493300Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Call Post-Process callbacks\",\"depth\":1,\"durationTicks\":8758}"}
+{"timestamp":"2026-12-09T15:39:31.262502400Z","thread_id":"46952","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Build player\",\"depth\":0,\"durationTicks\":109796132}"}

@@ -1,0 +1,32 @@
+{"timestamp":"2026-12-10T14:18:50.825207500Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Call internal build started callbacks\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:18:50.826072400Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Call internal build started callbacks\",\"depth\":1,\"durationTicks\":12429}"}
+{"timestamp":"2026-12-10T14:18:51.167483600Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Preprocess Player\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:18:51.328284100Z","thread_id":"51868","log_level":"Info","message":"1 URP assets included in build\r\n- PC_RPAsset - Assets/Settings/PC_RPAsset.asset\r\n\t - PC_Renderer - Assets/Settings/PC_Renderer.asset - UnityEngine.Rendering.Universal.UniversalRendererData\r\n"}
+{"timestamp":"2026-12-10T14:18:51.372122400Z","thread_id":"51868","log_level":"Info","message":"[TestRunBuilder] Creating new file 'Assets/Resources/PerformanceTestRunInfo.json' (3219 bytes)"}
+{"timestamp":"2026-12-10T14:18:51.373933400Z","thread_id":"51868","log_level":"Info","message":"[TestRunBuilder] Creating new file 'Assets/Resources/PerformanceTestRunSettings.json' (23 bytes)"}
+{"timestamp":"2026-12-10T14:18:51.567517400Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Preprocess Player\",\"depth\":1,\"durationTicks\":4000349}"}
+{"timestamp":"2026-12-10T14:18:51.567536700Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Save scenes before build\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:18:51.569869100Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Save scenes before build\",\"depth\":1,\"durationTicks\":23165}"}
+{"timestamp":"2026-12-10T14:18:51.686175000Z","thread_id":"51868","log_level":"Warning","message":"The following asset(s) located in immutable packages were unexpectedly altered. Making changes to immutable packages isn't recommended because the changes can be lost without any warning during Package Manager operations.\n  Packages/dev.purrnet.ui/Runtime/MaterialIcon/Icons/Resources/Fonts & Materials/MaterialIcons.asset\n"}
+{"timestamp":"2026-12-10T14:18:51.713391600Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prepare For Build\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:18:51.750586800Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prepare For Build\",\"depth\":1,\"durationTicks\":372099}"}
+{"timestamp":"2026-12-10T14:18:51.751046100Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"ProducePlayerScriptAssemblies\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:18:59.503304500Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Prebuild Cleanup and Recompile\",\"depth\":2}"}
+{"timestamp":"2026-12-10T14:18:59.711335100Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Compile scripts\",\"depth\":3}"}
+{"timestamp":"2026-12-10T14:19:13.546806500Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Compile scripts\",\"depth\":3,\"durationTicks\":138354722}"}
+{"timestamp":"2026-12-10T14:19:13.546817100Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Generate and validate platform script types\",\"depth\":3}"}
+{"timestamp":"2026-12-10T14:19:13.588912000Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Generate and validate platform script types\",\"depth\":3,\"durationTicks\":420677}"}
+{"timestamp":"2026-12-10T14:19:13.588917700Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Prebuild Cleanup and Recompile\",\"depth\":2,\"durationTicks\":140856827}"}
+{"timestamp":"2026-12-10T14:19:13.591062300Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"ProducePlayerScriptAssemblies\",\"depth\":1,\"durationTicks\":218400258}"}
+{"timestamp":"2026-12-10T14:19:13.591083500Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Verify Build setup\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:19:13.730767900Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetUnityAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-12-10T14:19:13.881044000Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetUnityAssemblies\",\"depth\":2,\"durationTicks\":1502779}"}
+{"timestamp":"2026-12-10T14:19:13.881058900Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"GetPlayerAssemblies\",\"depth\":2}"}
+{"timestamp":"2026-12-10T14:19:13.943425200Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"GetPlayerAssemblies\",\"depth\":2,\"durationTicks\":623463}"}
+{"timestamp":"2026-12-10T14:19:13.943885800Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Check old data build\",\"depth\":2}"}
+{"timestamp":"2026-12-10T14:19:13.981356500Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Check old data build\",\"depth\":2,\"durationTicks\":374664}"}
+{"timestamp":"2026-12-10T14:19:13.981677800Z","thread_id":"51868","log_level":"Error","message":"'Assets/Scenes/MenuScene.unity' is an incorrect path for a scene file. BuildPlayer expects paths relative to the project folder."}
+{"timestamp":"2026-12-10T14:19:13.981849700Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Verify Build setup\",\"depth\":1,\"durationTicks\":3907682}"}
+{"timestamp":"2026-12-10T14:19:14.177270900Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepStart\",\"stepName\":\"Call Post-Process callbacks\",\"depth\":1}"}
+{"timestamp":"2026-12-10T14:19:14.178001300Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Call Post-Process callbacks\",\"depth\":1,\"durationTicks\":7576}"}
+{"timestamp":"2026-12-10T14:19:14.178011100Z","thread_id":"51868","log_level":"Info","message":"{\"type\":\"StepEnd\",\"stepName\":\"Build player\",\"depth\":0,\"durationTicks\":234716732}"}

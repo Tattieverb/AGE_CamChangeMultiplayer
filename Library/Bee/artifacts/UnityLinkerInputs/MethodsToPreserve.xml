@@ -1,0 +1,66 @@
+<linker>
+	<assembly fullname="PurrNet.Lobby" ignoreIfMissing="1">
+		<type fullname="PurrNet.Lobby.ContextMenuEntry">
+			<method name="Select"/>
+		</type>
+		<type fullname="PurrNet.Lobby.CreateLobbyView">
+			<method name="CreateLobby"/>
+			<method name="CreateLobby"/>
+		</type>
+		<type fullname="PurrNet.Lobby.DeviceLogin">
+			<method name="Login"/>
+		</type>
+		<type fullname="PurrNet.Lobby.JoinWithCodeView">
+			<method name="Submit"/>
+		</type>
+		<type fullname="PurrNet.Lobby.LobbyBrowserView">
+			<method name="TriggerRefresh"/>
+		</type>
+		<type fullname="PurrNet.Lobby.LobbyChat">
+			<method name="SendChatMessage"/>
+		</type>
+		<type fullname="PurrNet.Lobby.LobbyInfoEntry">
+			<method name="Enter"/>
+		</type>
+		<type fullname="PurrNet.Lobby.LobbyView">
+			<method name="CopyLobbyCodeToClipboard"/>
+			<method name="LeaveLobby"/>
+			<method name="ToggleMicrophone"/>
+			<method name="ToggleReady"/>
+		</type>
+		<type fullname="PurrNet.Lobby.MainMenuView">
+			<method name="BrowseLobbies"/>
+			<method name="CreateLobby"/>
+			<method name="JoinWithCode"/>
+			<method name="Logout"/>
+			<method name="Matchmake"/>
+			<method name="QuitGame"/>
+		</type>
+		<type fullname="PurrNet.Lobby.MatchmakingView">
+			<method name="Cancel"/>
+		</type>
+		<type fullname="PurrNet.Lobby.OpenURL">
+			<method name="Open"/>
+			<method name="Open"/>
+			<method name="Open"/>
+		</type>
+		<type fullname="PurrNet.Lobby.PlayerEntry">
+			<method name="Kick"/>
+		</type>
+	</assembly>
+	<assembly fullname="PurrNet.Lobby.PurrNet" ignoreIfMissing="1">
+		<type fullname="PurrNet.Lobby.PurrNet.PurrPasswordLogin">
+			<method name="Login"/>
+			<method name="Register"/>
+		</type>
+	</assembly>
+	<assembly fullname="PurrUI.Runtime" ignoreIfMissing="1">
+		<type fullname="PurrNet.UI.CloseParentView">
+			<method name="Close"/>
+			<method name="Close"/>
+		</type>
+		<type fullname="PurrNet.UI.MonoView">
+			<method name="PopMe"/>
+		</type>
+	</assembly>
+</linker>

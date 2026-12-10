@@ -1,0 +1,28 @@
+-------------------------------------------------------------------------------
+Build Report - Content Size Statistics
+Serialized File count                      4
+Resource file count                        3
+Object count                            2499
+Serialized Files                       2.5 mb	  33.8%
+Serialized Files Headers              74.7 kb	   1.0%
+Resource data (Texture,Audio...)       4.9 mb	  66.2%
+Total build size                       7.4 mb
+
+Largest Types:
+     4.4 mb	  59.5% Texture2D
+     1.3 mb	  18.0% Shader
+   512.2 kb	   6.8% Cubemap
+   418.6 kb	   5.5% ComputeShader
+   344.2 kb	   4.5% TextRendering::Font
+   284.8 kb	   3.8% MonoScript
+
+Largest Assets:
+     1.0 mb	  13.9% Assets/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF.asset
+   522.8 kb	   6.9% Resources/unity_builtin_extra
+   376.9 kb	   5.0% Assets/TextMesh Pro/Shaders/TMP_SDF-Mobile.shader
+   344.5 kb	   4.6% Assets/TextMesh Pro/Fonts/LiberationSans.ttf
+   335.4 kb	   4.4% Packages/com.unity.render-pipelines.universal/Shaders/Lit.shader
+   262.6 kb	   3.5% Packages/com.unity.render-pipelines.universal/Textures/SMAA/AreaTex.tga
+   155.8 kb	   2.1% Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/InstanceOcclusionCullingKernels.compute
+    83.1 kb	   1.1% Packages/com.unity.render-pipelines.core/Runtime/RenderPipelineResources/GPUDriven/OccluderDepthPyramidKernels.compute
+-------------------------------------------------------------------------------
